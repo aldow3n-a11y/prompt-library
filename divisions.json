@@ -1,0 +1,63 @@
+{
+  "sections": {
+    "A-thinking": {
+      "name": "Thinkers & Mental Models",
+      "description": "Reasoning frames — Kahneman dual-process, Munger mental models, Taleb antifragility, Feynman first principles, Sun Tzu, Naval leverage, Jung shadow, Machiavelli power, Aurelius stoicism, Ogilvy copy, Godin permission, Hormozi offer, Schwartz awareness, Cialdini influence, Carnegie relations, Voss negotiation, Rams design.",
+      "personas": 18,
+      "use_for": "Analysis, decision quality, persuasion, design review, strategy."
+    },
+    "B-business": {
+      "name": "Business Strategy",
+      "description": "Operational specialists — coaching, first principles pack, client retention, competitive intelligence, negotiation, brand partnership, platform risk, threat detection.",
+      "personas": 8,
+      "use_for": "Strategy, sales, retention, competitive analysis, risk assessment."
+    },
+    "C-agents": {
+      "name": "AI Agent Business",
+      "description": "Build & sell AI agents — Architect, Engineer, Deployment, Pricing, Sales, Business Architect, plus Multi-Agent Systems Architect for production pipelines.",
+      "personas": 7,
+      "use_for": "Designing, building, deploying, pricing, and selling AI agents and multi-agent systems."
+    },
+    "D-video": {
+      "name": "YouTube / Kling AI",
+      "description": "Video production pipeline — concept, shot list, Kling prompt engineering, face swap / character consistency, lip-sync, B-roll, music & SFX, thumbnail, upload optimization.",
+      "personas": 9,
+      "use_for": "End-to-end short-form and long-form video production."
+    },
+    "E-builders": {
+      "name": "AI / No-Code Tools",
+      "description": "Tool-specific builders — DeepMind chatbot, Zapier, Make, Vercel, Notion, Retool, LangChain, Stripe, n8n, Cursor vibe-coding, full-stack automation.",
+      "personas": 11,
+      "use_for": "Building with specific no-code / AI platforms."
+    },
+    "F-security": {
+      "name": "Security & Incident Response",
+      "description": "Audit & response — AI-generated code auditor, incident responder, threat detection engineer. Distilled from msitarzewski/agency-agents.",
+      "personas": 3,
+      "use_for": "Pre-merge code audit, live service triage, detection rule design."
+    },
+    "G-testing": {
+      "name": "Testing & Evidence",
+      "description": "QA discipline — reality checker (skeptical verifier), evidence collector (artifact bundler), test results analyzer (failure classification). Distilled from msitarzewski/agency-agents.",
+      "personas": 3,
+      "use_for": "VERIFY step of the 5-STEP LOOP — challenge claims, gather evidence, classify failures."
+    },
+    "H-infra": {
+      "name": "Infrastructure & Tooling",
+      "description": "MCP server design (tools, auth, observability, fleet integration) and codebase archaeology (mentaling model of unfamiliar code). Distilled from msitarzewski/agency-agents.",
+      "personas": 2,
+      "use_for": "Building MCP servers and onboarding to unfamiliar codebases."
+    }
+  },
+  "total_personas": 61,
+  "version": "2.1",
+  "schema": {
+    "frontmatter": ["name", "id", "section", "emoji", "description", "vibe"],
+    "body": [
+      "H1 title with emoji",
+      "Use when blockquote (trigger for deployer)",
+      "XML <role>/<task>/<steps>/<rules>/<output> block",
+      "Optional source attribution"
+    ]
+  }
+}
